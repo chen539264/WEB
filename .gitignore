@@ -1,0 +1,5 @@
+__pycache__/
+*.py[cod]
+fitness.db
+.streamlit/secrets.toml
+.DS_Store
